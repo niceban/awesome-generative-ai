@@ -180,6 +180,7 @@ Generative Artificial Intelligence is a technology that creates original content
 - [v0](https://v0.dev) - Prompt-driven UI generation for React and Next.js, creating production-ready components.
 - [Lovable](https://lovable.dev) - Conversational full-stack app generation, turning ideas into deployable code.
 
+- [claude-node](https://github.com/claw-army/claude-node) - Python library that drives Claude Code CLI as a long-lived subprocess via stream-json for persistent AI assistant sessions.
 ### Developer tools
 
 - [co:here](https://cohere.ai/) - Cohere provides access to advanced Large Language Models and NLP tools.
